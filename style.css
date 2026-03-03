@@ -1,0 +1,120 @@
+:root {
+    --primary-gradient: linear-gradient(135deg, #e11417 0%, #e11417 100%);
+    --glass: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.15);
+}
+
+
+
+body {
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+    background-color: #2f2919;
+    color: rgb(255, 148, 148);
+}
+
+.col-lg-6 {
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+        
+}
+
+
+.hero-section {
+    overflow: hidden;
+    position: relative;
+    height: 100%;
+    width: 100%;
+    padding: 0%;
+      background: linear-gradient(
+          135deg, 
+          rgba(255, 245, 250, 0.137) 0%, 
+           rgba(246, 212, 227, 0.156) 100%
+        ), 
+        url('https://images.unsplash.com/photo-1571091718767-18b5b1457add?q=80&w=872&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'); 
+      
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-section img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -100;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+#player {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100vw;
+    height: 56.25vw;
+    min-height: 100vh;
+    min-width: 177.77vh;
+    transform: translate(-50%, -50%);
+    filter: brightness(0.4) saturate(1.2);
+}
+
+.video-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.8) 100%);
+    z-index: -99;
+}
+
+.navbar {
+    backdrop-filter: blur(15px);
+    background: rgba(0, 0, 0, 0.7) !important;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.glass-card {
+    background: var(--glass) !important;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border) !important;
+    border-radius: 24px;
+    transition: all 0.4s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.15) !important;
+}
+
+.btn-primary {
+    background: var(--primary-gradient);
+    border: none;
+    transition: 0.3s;
+}
+
+.promotion {
+    background-image: url("https://images.unsplash.com/photo-1591107576521-87091dc07797?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"); /* your image path */
+    background-size: cover;
+    background-position: center;
+    padding: 150px 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+    
